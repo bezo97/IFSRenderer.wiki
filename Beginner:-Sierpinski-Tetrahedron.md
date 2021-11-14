@@ -41,4 +41,4 @@ This short beginner tutorial shows how to create the [Sierpinski Tetrahedron](ht
 You've completed the tutorial, but not the artwork! 
 - This is a good base for further exploration: try adding new transforms, modify connections, see what each parameter does. Make the artwork colorful by giving a background color and adding a color palette (top of the editor window).
 - Make a final render, as described in the [Getting Started Guide](Getting-Started-Guide).
-- Post your issues or artwork on the [Forum](https://github.com/bezo97/IFSRenderer/discussions).
+- Post your issues or artwork on the [Forum](https://github.com/bezo97/IFSRenderer/discussions/categories/show-and-tell).
