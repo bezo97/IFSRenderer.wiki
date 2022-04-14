@@ -39,7 +39,37 @@ Now let’s start playing around and explore the effect of the parameters.
 #Useful Parameters and their Effects
 Let’s start with the radius of the Spherical. A smaller value for the Radius will cause the nebula to become increasingly diffuse, a larger value will make it sharper. You can easily shift the value into ranges where it won’t look like a nebula anymore. As a rule of thumb, you want visible structure but not obvious repetition. Keep in mind that the result is basically a fractal, so you can get stuff like spikes from repeating increasingly smaller shapes or spirals that look unnatural. Of course, feel free to use them anyway if you like the look!
 
-| | | |
-:-----:|:-----:|:-----:|:-----:
-|![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r0.9.png?raw=true)|![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop.png?raw=true)
-)|![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r1.1.png?raw=true)|
+<table style="width:100%">
+  <tr>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r0.9.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r1.1.png?raw=true" width=300></th>
+  </tr>
+    <tr>
+    <td><center>Radius = 0.9</center></td>
+    <td><center>Radius = 1</center></td>
+    <td><center>Radius = 1.1</center></td>
+  </tr>
+  <tr>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r0.5.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r0.1.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r-0.2.png?raw=true" width=300></th>
+  </tr>
+  </tr>
+    <tr>
+    <td><center>Radius = 0.5</center></td>
+    <td><center>Radius = 0.1</center></td>
+    <td><center>Radius = -0.2</center></td>
+  </tr>
+  <tr>
+    <th></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r0.1.png?raw=true" width=300></th>
+    <th></th>
+  </tr>
+  </tr>
+    <tr>
+    <td><center></center></td>
+    <td><center>Radius = -0.5</center></td>
+    <td><center></center></td>
+  </tr>
+</table>
