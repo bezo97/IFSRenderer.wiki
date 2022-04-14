@@ -5,7 +5,18 @@ Feel free to use this effect, if you like it, I mostly mention it so that when i
 # The Basic Building Blocks
 We’ll start with the basic loop from last time, but before we jump into it, I’d like to point out something that some of you might have already noticed: the loop in the last tutorial was a bit more complicated than it needed to be. The bread and butter of any nebula are Affine and Spherical. he left shows the loop from the last tutorial. Since both Sphericals did the exact same thing last time, we could have used just one. However, this isn’t necessarily always true, so think of the right one as an extremely basic version, while the left side is a bit more versatile and will form the backbone of almost any loop that you will be using for star fields and nebulae.
 
-| Italic             |  Block letters |
+| Two Sphericals|  One Spherical |
 :-------------------------:|:-------------------------:
 ![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/basic_loop.png?raw=true)|![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/most_basic_loop.png?raw=true)|
+With version 1.2 of IFSRenderer, a new parameter is introduced to Spherical: the Radius. A Spherical is just an inversion of the entire 3D space with respect to a sphere if the Offset = 0. A point that is 0.5 unit lengths from the origin will be moved to 2 unit lengths away with the same direction, i.e. the signs and ratios for the three spatial coordinates will remain the same. The smaller the radius, the smaller the sphere used for inverting, and the farther apart the transform will spread whatever is given to it. As a rule of thumb, a smaller radius will generate more diffuse structures, a larger radius will generate smaller and sharper structures.
+
+# Some Common Pitfalls
+As a rule of thumb, making a nebula using Affines and Sphericals is about balancing the parameters of the different nodes to achieve a look that you  like. Here are some pitfalls that can be avoided, because they can lead to dead ends where nothing you tweak will make it look quite right again. Here’s a list of things that can go wrong:
+•	High values (much larger than 1) in the Translate portion of Affines can make it difficult to balance the rest of the nebula, especially when most other values are small.
+•	Choosing different values for the Scale portion of Affines (for example 1, 1, 2) will start distorting the nebula and make the Affine non-conformal. 
+•	Adding large (more than about 20 degrees) to all three angles of the Rotate portion of an Affine can make it impossible to get any kind of filaments in the nebula and result in a dotty and a bit unnatural look. Though this can vary greatly depending on your exact parameters. It’s always good to start with only one or two angles.
+•	Picking a very small radius for a Spherical can make the nebula extremely diffuse and devoid of any structure.
+•	Picking a very large radius for a Spherical can cause the nebula to decay into small dots or copies of the entire thing.
+•	Setting the Offset of a Spherical to anything other than zero will add distortion and make it non-conformal.
+•	Any nebula that is also used to generate stars will cause elongated and even bent stars if any of the used transforms is non-conformal
 
