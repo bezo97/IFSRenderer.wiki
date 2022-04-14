@@ -1,5 +1,4 @@
 ![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/title.png?raw=true)
-# Starfields and Nebula - Part 2
 ## Quick Note on Angle Preservation and Conformality
 I will occasionally mention that a certain action will make a transform non-conformal or break angle-preservation. You don’t have to worry too much about the math behind this, what it means is that shapes are distorted by such transforms, i.e., stretched, squished, or skewed. When the effect is subtle, it can add nice filament-like structures to a nebula. However, as soon as you add stars, it will also stretch, squish, or skew your stars, resulting in oval or even long bent “stars”, which look very unnatural.
 Feel free to use this effect, if you like it, I mostly mention it so that when it happens and you want to get rid of you, you will know what to look for in your parameters.
