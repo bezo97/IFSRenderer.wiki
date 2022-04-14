@@ -127,4 +127,46 @@ The neat property of this trick is that while it changes the overall sharpness o
 
 On the right side, you can see an example of a loop that uses two different Sphericals. This allows to set a different Radius and Offset for each of the two, giving a bit more control over the look of your nebula.
 
+<table style="width:100%">
+  <tr>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r1_1.15_r2_1.png?raw=true" width=300></th>
+  <tr>
+    <td><center>R1 = 1, R2 = 1</center></td>
+    <td><center>R1 = 1.15, R2 = 1</center></td>
+  </tr>
+  <tr>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r1_1_r2_1.4.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r1_1.15_r2_1.4_self.png?raw=true" width=300></th>
+  </tr>
+  <tr>
+    <td><center>R1 = 1, R2 = 1.4</center></td>
+    <td><center>R1 = 1.15, R2 = 1.4</center></td>
+  </tr>
+</table>
 
+This shows that it can be worth exploring a few combinations!
+Now that we have a basic idea of what the radius can do, we can duplicate our loop to overlay a slightly modified copy. We also combine what he learned until now. We pick the lower right panel of the last examples (R1 = 1.15, R2 = 1.4) and right click Spherical 2, which is a bit too structured, and make it loop into itself. Your loop should now look like this.
+
+<table style="width:100%">
+  <tr>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r1_1.15_r2_1.4_self.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/basic_loop_self.png?raw=true" width=300></th>
+  <tr>
+    <td><center>R1 = 1, R2 = 1, Sp 2 -> Sp 2</center></td>
+    <td><center>Corresponding Loop</center></td>
+  </tr>
+</table>
+
+Now let’s duplicate the entire loop, either by selecting each node and pressing Ctrl + D or by clicking the little round icon with the two sheets of paper on them, as shown in the right panel. Do this carefully and pull each separated node out of the initial loop so you don’t lose track. This part is a bit finnicky. Once done, separate the two loops by removing all connections between them. You can right click drag & drop between two nodes to add/remove a connection or set the arrow’s weight to zero. I took the time to rename each node to clearly separate the loops. Once done, it should look like this:
+
+![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/loops_A_B.png?raw=true)
+
+Note that duplicating nodes splits their overall Base Weight in half, so each of these now has Base Weight = 0.5. This is fine with two loops because they have equal weight, but we must keep it in mind in case we want to add a third one, so the weights remain balanced, because duplicating one of these loops again would generate two new loops with weights of 0.25 while the other would retain weights of 0.5!
+For the second loop, we set R1 = 1, R2 = 0.5 and add another self-loop to the Spherical 1 of Loop B to get a nice and fuzzy cloud around or initial nebula.
+
+![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/loops_A_B_numbered.png?raw=true)
+
+We now go through all nodes and set their Base Weight = 1 and Start Weight = 0. Leave only Affine A1 and Affine B1 at Start Weight = 1. This has no effect on the appearance right now, but it will make it much easier to control the visibility of each individual loop later down the line, because we won’t have to adjust the Start Weight of all the nodes individually. Here’s what it should look like once you arrive at this step:
+
+![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/A_B_self.png?raw=true)
