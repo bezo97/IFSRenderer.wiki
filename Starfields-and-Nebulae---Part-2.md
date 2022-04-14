@@ -340,7 +340,47 @@ The last step is to balance our nebula. You see that it was kind of dark while c
 <table style="width:100%">
   <tr>
     <td><center>Spherical 1<br>Opacity = -1</center></td>
-    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/tricolor_06_spherical1_-1.png?raw=true" width=600></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/tricolor_06_spherical1_-1.png?raw=true" width=500></th>
+    <th>
+  </tr>
+  <tr>
+    <td><center>Spherical 1<br>Opacity = 0.25<br><br>Looks already much better, let’s move on.
+</center></td>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/tricolor_07_Spherical1_0.25.png?raw=true" width=500></th>
+    <th>
+  </tr>
+  <tr>
+    <td><center>Affine 1<br>Opacity = -1</center></td>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/tricolor_08_Affine1_-1.png?raw=true" width=500></th>
+    <th>
+  </tr>
+  <tr>
+    <td><center>Affine 1<br>Opacity = 0.25<br><br>Now let’s focus on the area just right of the center.</center></td>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/tricolor_09_Affine1_0.25.png?raw=true" width=500></th>
+    <th>
+  </tr>
+  <tr>
+    <td><center>Affine 3<br>Opacity = -1</center></td>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/tricolor_10_Affine3_-1.png?raw=true" width=500></th>
+    <th>
+  </tr>
+  <tr>
+    <td><center>Affine 3<br>Opacity = 0.35<br><br>There is still a small bright patch between the yellow and red areas in the left half.</center></td>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/tricolor_11_Affine3_0.35.png?raw=true" width=500></th>
+    <th>
+  </tr>
+  <tr>
+    <td><center>Spherical 2<br>Opacity = -1<br><br>Unfortunately, this turns out to be part of Spherical 2, so we can’t correct it without affecting all of the red parts, we need to be careful.</center></td>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/tricolor_12_Spherical2_-1.png?raw=true" width=500></th>
+    <th>
+  </tr>
+  <tr>
+    <td><center>Spherical 2<br>Opacity = 0.43<br><br>The red gets a bit fainter, but the bright spot is removed. This last tweak is an example of fine-tuning, others might not do it.</center></td>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/tricolor_12_Spherical2_0.43.png?raw=true" width=500></th>
     <th>
   </tr>
 </table>
+
+This can be iterated multiple times. Also, it needs to be re-tweaked every time Weights, Brightness or Gamma are adjusted, so it’s best to only start it once you’re happy with the overall look.
+
+**Now go and enjoy making your own space art! :)**
