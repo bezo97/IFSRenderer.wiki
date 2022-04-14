@@ -73,3 +73,58 @@ Let’s start with the radius of the Spherical. A smaller value for the Radius w
     <td><center></center></td>
   </tr>
 </table>
+
+The image above shows an example for how the radius will influence the look of your nebula. The top three panels are probably the most interesting ones, and somewhere around Radius = 1 will be the best range. Values around 0.1 – 0.5 will not add interesting nebula elements, but together with a transform that generates stars, they can be used to generate a more uniform star field around the nebula, if desired.
+Now let’s have a look at the Offset parameter. This will make it non-conformal and add distortion! For the following images, the Radius = 1.
+
+<table style="width:100%">
+  <tr>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_o0.01.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_o0.025.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_o0.05.png?raw=true" width=300></th>
+  </tr>
+  <tr>
+    <td><center>Offset = 0.01</center></td>
+    <td><center>Offset = 0.025</center></td>
+    <td><center>Offset = 0.05</center></td>
+  </tr>
+  <tr>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_o-0.01.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_o-0.025.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_o-0.05.png?raw=true" width=300></th>
+  </tr>
+  <tr>
+    <td><center>Offset = -0.01</center></td>
+    <td><center>Offset = -0.025</center></td>
+    <td><center>Offset = -0.05</center></td>
+  </tr>
+</table>
+
+As you can see, the nebula is very sensitive to changes in Offset, and even small values will quickly distort it beyond looking like a natural nebula. It can be a neat trick to add a bit of structure, especially if the nebula is diffuse. Play around yourself to see the combined effects.
+Another simple trick to change the characteristic of a nebula is connecting nodes to themselves. This is done by right clicking and it will add an arrow looping back to the same node. For Sphericals, this will often make the nebula more diffuse, it’s a useful way to quickly get rid of unwanted structure. Of course, this can also be done on the Affines, which will often add structure. Or you can add connections between different nodes. Just play around to see what works, the effects aren’t always straightforward. If the effect is too extreme, click the arrow and adjust its weight to see if it looks nice with a lower weight.
+
+<table style="width:100%">
+  <tr>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/most_basic_loop_self.png?raw=true" width=300></th>
+  <tr>
+    <td><center>Initial Nebula with Radius = 1</center></td>
+    <td><center>Connect Spherical to itself</center></td>
+  </tr>
+  <tr>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_self.png?raw=true" width=300></th>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r-0.5_self.png?raw=true" width=300></th>
+  </tr>
+  <tr>
+    <td><center>Self loop with Radius = 1</center></td>
+    <td><center>Self loop with Radius = -0.5</center></td>
+  </tr>
+</table>
+
+The neat property of this trick is that while it changes the overall sharpness of the nebula, it often doesn’t affect its larger structure much, so you can modify sharpness “in-place” instead of having it shift back and forth like changing the Radius or any parameters of the Affines will often do. Play with the weight of the arrow to explore different degrees of this effect.
+
+# Multiple Sphericals
+
+On the right side, you can see an example of a loop that uses two different Sphericals. This allows to set a different Radius and Offset for each of the two, giving a bit more control over the look of your nebula.
+
+
