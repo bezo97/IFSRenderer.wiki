@@ -326,9 +326,21 @@ You can see the effect, and you can now also identify which Spherical is respons
 </table>
 
 The table below shows the color values for the last images, the Affines and Stars nodes are untouched.
+
 | | Spherical 1|Spherical 2|Spherical 3|
 :-----:|:-----:|:-----:|:-----:
 Color Index|	0.26|	0.596|	0.041|
 Color Speed|	0.97|	0.98|	0.419|
 
 Spherical 3’s Color Index is in the relatively wide yellowish band at the start of the gradient, so it can have a much lower color speed and keep its color visible, unlike the red part, which would completely change color even at 0.9.
+
+## Balancing Opacities
+The last step is to balance our nebula. You see that it was kind of dark while coloring it, so I pumped up Brightness and Gamma. Some areas are overly bright, and we can use the Opacity wiggling trick again to find out which nodes contribute most to the overly bright areas. The white and cyan blob close to the middle is our most obvious problem, so we go look for the culprit. That way we hunt down one problem after another. The left will list the changes compared to the step before so you can follow the adjustments and adapt the procedure to your nebula.
+
+<table style="width:100%">
+  <tr>
+    <td><center>Spherical 1<br>Opacity = -1</center></td>
+    <th><img src="https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/tricolor_06_spherical1_-1.png?raw=true" width=600></th>
+    <th>
+  </tr>
+</table>
