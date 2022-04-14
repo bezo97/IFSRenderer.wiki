@@ -325,9 +325,10 @@ You can see the effect, and you can now also identify which Spherical is respons
   </tr>
 </table>
 
-
+The table below shows the color values for the last images, the Affines and Stars nodes are untouched.
 | | Spherical 1|Spherical 2|Spherical 3|
 :-----:|:-----:|:-----:|:-----:
 Color Index|	0.26|	0.596|	0.041|
 Color Speed|	0.97|	0.98|	0.419|
 
+Spherical 3’s Color Index is in the relatively wide yellowish band at the start of the gradient, so it can have a much lower color speed and keep its color visible, unlike the red part, which would completely change color even at 0.9.
