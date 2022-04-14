@@ -28,7 +28,10 @@ Set the following values in the main window:
 1. Set Warmup = 70
 Then open the editor and create the loop shown on the upper right image. Do not touch any values for the Spherical yet, the values for the two Affines are (it doesn’t matter which is which):
 
-	Translate	Scale	Rotate
-Affine1	1.2	0.2	0.6	1	1	1	0	60	60
-Affine2	-1	0.4	0.6	2	2	2	60	60	0
+| | |	Translate | | |	Scale| | |	Rotate| |
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Affine1|	1.2|	0.2|	0.6|	1|	1|	1|	0|	60|	60|
+Affine2|	-1|	0.4|	0.6|	2|	2|	2|	60|	60|	0|
 
+
+test
