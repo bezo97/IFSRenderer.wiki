@@ -13,11 +13,22 @@ With version 1.2 of IFSRenderer, a new parameter is introduced to Spherical: the
 
 # Some Common Pitfalls
 As a rule of thumb, making a nebula using Affines and Sphericals is about balancing the parameters of the different nodes to achieve a look that you  like. Here are some pitfalls that can be avoided, because they can lead to dead ends where nothing you tweak will make it look quite right again. Here’s a list of things that can go wrong:
-•	High values (much larger than 1) in the Translate portion of Affines can make it difficult to balance the rest of the nebula, especially when most other values are small.
-•	Choosing different values for the Scale portion of Affines (for example 1, 1, 2) will start distorting the nebula and make the Affine non-conformal. 
-•	Adding large (more than about 20 degrees) to all three angles of the Rotate portion of an Affine can make it impossible to get any kind of filaments in the nebula and result in a dotty and a bit unnatural look. Though this can vary greatly depending on your exact parameters. It’s always good to start with only one or two angles.
-•	Picking a very small radius for a Spherical can make the nebula extremely diffuse and devoid of any structure.
-•	Picking a very large radius for a Spherical can cause the nebula to decay into small dots or copies of the entire thing.
-•	Setting the Offset of a Spherical to anything other than zero will add distortion and make it non-conformal.
-•	Any nebula that is also used to generate stars will cause elongated and even bent stars if any of the used transforms is non-conformal
+* High values (much larger than 1) in the Translate portion of Affines can make it difficult to balance the rest of the nebula, especially when most other values are small.
+* Choosing different values for the Scale portion of Affines (for example 1, 1, 2) will start distorting the nebula and make the Affine non-conformal. 
+* Adding large (more than about 20 degrees) to all three angles of the Rotate portion of an Affine can make it impossible to get any kind of filaments in the nebula and result in a dotty and a bit unnatural look. Though this can vary greatly depending on your exact parameters. It’s always good to start with only one or two angles.
+* Picking a very small radius for a Spherical can make the nebula extremely diffuse and devoid of any structure.
+* Picking a very large radius for a Spherical can cause the nebula to decay into small dots or copies of the entire thing.
+* Setting the Offset of a Spherical to anything other than zero will add distortion and make it non-conformal.
+* Any nebula that is also used to generate stars will cause elongated and even bent stars if any of the used transforms is non-conformal
+
+# Recreating the Basic Flame
+Set the following values in the main window:
+1. On the left side, set your Field of View = 30
+1. On the right side, set the image size to 1000 x 1000, then click Preview
+1. Set Warmup = 70
+Then open the editor and create the loop shown on the upper right image. Do not touch any values for the Spherical yet, the values for the two Affines are (it doesn’t matter which is which):
+
+	Translate	Scale	Rotate
+Affine1	1.2	0.2	0.6	1	1	1	0	60	60
+Affine2	-1	0.4	0.6	2	2	2	60	60	0
 
