@@ -34,4 +34,12 @@ Affine1|	1.2|	0.2|	0.6|	1|	1|	1|	0|	60|	60|
 Affine2|	-1|	0.4|	0.6|	2|	2|	2|	60|	60|	0|
 
 
-test
+Now let’s start playing around and explore the effect of the parameters.
+
+#Useful Parameters and their Effects
+Let’s start with the radius of the Spherical. A smaller value for the Radius will cause the nebula to become increasingly diffuse, a larger value will make it sharper. You can easily shift the value into ranges where it won’t look like a nebula anymore. As a rule of thumb, you want visible structure but not obvious repetition. Keep in mind that the result is basically a fractal, so you can get stuff like spikes from repeating increasingly smaller shapes or spirals that look unnatural. Of course, feel free to use them anyway if you like the look!
+
+| | | |
+:-----:|:-----:|:-----:|:-----:
+|![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r0.9.png?raw=true)|![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop.png?raw=true)
+)|![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/initial_basic_loop_r1.1.png?raw=true)|
