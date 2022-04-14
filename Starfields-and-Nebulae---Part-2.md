@@ -325,9 +325,9 @@ You can see the effect, and you can now also identify which Spherical is respons
   </tr>
 </table>
 
-<center>
+
 | | Spherical 1|Spherical 2|Spherical 3|
 :-----:|:-----:|:-----:|:-----:
 Color Index|	0.26|	0.596|	0.041|
 Color Speed|	0.97|	0.98|	0.419|
-</center>
+
