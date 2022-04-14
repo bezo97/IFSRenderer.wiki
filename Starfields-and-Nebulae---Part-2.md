@@ -5,5 +5,7 @@ Feel free to use this effect, if you like it, I mostly mention it so that when i
 # The Basic Building Blocks
 We’ll start with the basic loop from last time, but before we jump into it, I’d like to point out something that some of you might have already noticed: the loop in the last tutorial was a bit more complicated than it needed to be. The bread and butter of any nebula are Affine and Spherical. he left shows the loop from the last tutorial. Since both Sphericals did the exact same thing last time, we could have used just one. However, this isn’t necessarily always true, so think of the right one as an extremely basic version, while the left side is a bit more versatile and will form the backbone of almost any loop that you will be using for star fields and nebulae.
 
+| Italic             |  Block letters |
+:-------------------------:|:-------------------------:
+![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/basic_loop.png?raw=true)|![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/most_basic_loop.png?raw=true)|
 
-![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/basic_loop.png?raw=true)  |  ![](https://github.com/baeldin/IFSRenderer_nebula_tutorial/blob/main/part_2/most_basic_loop.png?raw=true) |
