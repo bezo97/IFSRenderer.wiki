@@ -2,19 +2,19 @@ This short beginner tutorial shows how to create the [Sierpinski Tetrahedron](ht
 - Open IFSRenderer, start a new blank fractal (`File/New`) and open the Editor window.
 - From the transforms list, click on `Scale Center` to add a new iterator with it. Click 3 more times to place iterators:
 <p align="center">
- <img src="https://i.imgur.com/CHluZUZ.png" width="50%" height="50%"/><br/>
+ <img src="https://github.com/bezo97/IFSRenderer/assets/26039350/fdedeac4-80b5-427c-94b5-476934a8e399" width="50%" height="50%"/><br/>
  <i>Initial node arrangement</i>
 </p>
 
-- Let's rearrange the nodes a bit (by dragging mouse-left), and connect them up in both directions (by dragging mouse-right between unconnected nodes):
+- Let's rearrange the nodes a bit (by dragging the top part of nodes), and connect them up in both directions (by dragging between unconnected nodes):
 <p align="center">
- <img src="https://i.imgur.com/t7eQ0Po.png" width="50%" height="50%"/><br/>
+ <img src="https://github.com/bezo97/IFSRenderer/assets/26039350/2c3fe5a2-cf11-45a4-848f-0bb1e6445fdd" width="50%" height="50%"/><br/>
  <i>Rearranged nodes</i>
 </p>
 
-- We'll need the iterators to connect to themselves, just simply right-click on each of them:
+- We'll need the iterators to connect to themselves, just simply click the button with the circular icon on each node:
 <p align="center">
- <img src="https://i.imgur.com/OqaK8gj.png" width="50%" height="50%"/><br/>
+ <img src="https://github.com/bezo97/IFSRenderer/assets/26039350/8c93a238-6277-4dd7-97a3-101d17cbe7d4" width="50%" height="50%"/><br/>
  <i>Final node structure</i>
 </p>
 
