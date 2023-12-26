@@ -15,7 +15,7 @@ The project takes inspiration from the [flame algorithm](https://flam3.com/flame
 </p>
 
 - It is possible to use iterators that have no out-going weights, in which case the iteration will simply restart.
-- Entropy: This is an idea introduced to me by zy0rg, but in IFSRenderer it's only partially implemented. For now, the iteration depth is not defined by a constant (such as 10.000 in flame) but there's a (global) probability that the point is terminated in each iteration.
+- Syntropy/Entropy: This is an idea introduced to me by zy0rg, but in IFSRenderer it's only partially implemented. For now, the iteration depth is not defined by a constant (such as 10.000 in flame) but there's a (global) probability that the point is terminated in each iteration.
 - The warmup value (a.k.a. fuse count), which is constant 20 in flame can be adjusted by the user and it's 0 by default. This, along with the smooth starting distribution and relatively high entropy results in a "glowing" effect around the fractal. (which also seems to hide some of the noise!)  
 <p align="center">
  <img src="https://i.imgur.com/iIO1KoG.png" width="50%" height="50%"/><br/>
@@ -25,4 +25,4 @@ The project takes inspiration from the [flame algorithm](https://flam3.com/flame
 - The tonemapping differs in a bit that it doesn't calculate a 'good' brightness by looking up the maximum density in the histogram. Instead, the artist must adjust the brightness manually. This is by design - to prepare animations, where this would result in sometimes "flashing" frames when high density areas move in and out of frame.
 - The Anti-aliasing: it works without super-sampling, which would require lots of video memory and wouldn't allow high-resolution renders. Rather broken atm.
 - Xaos: it's the same under the hood, but there's a fancy node editor gui, which is more intuitive and user-friendly.
-- Duplicate operation: in flame when you duplicate an iterator it'll often change the whole look of the fractal. IFSRenderer tries to keep the original look by modifying the right weights.
+- Split operation: in flame when you duplicate an iterator it'll often change the whole look of the fractal. Using the split operation IFSRenderer tries to keep the original look by modifying the right weights. The well known duplicate operation is also available.
