@@ -1,5 +1,3 @@
-# Animations
-
 This short guide will show you how to turn static fractal params into moving animations. The basic idea is that you mark keyframes in time and the values are interpolated between keyframes. I've taken inspiration from Blender so the concepts may be familiar to some. Let's generate some random params to work with.
 
 ## Animations panel
