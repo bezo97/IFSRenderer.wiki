@@ -35,6 +35,16 @@ In this example `@Radius` is a custom variable that the user can modify in the e
 ## Notes
  - There's a built-in way to easily generate random numbers, use `random(next)` call to get a uniform random float in range 0-1.
  - You can do `return discarded_point;` to reset the iteration state.
+ - `iter_depth` is an input of type `int`. It is the current iteration depth. Feel free to experiment with it.
+
+## Using shared code in transforms (unreleased feature)
+
+In case you want to share common functions, constants etc. among transforms, you can do so by placing files containing glsl snippets in the `Library/Includes/` directory. These will be inserted in the compute kernel to be used in transforms.  
+In the transforms where you want to use shared code, add the following line in the header: (any extension is accepted)
+```java
+@Use: my-common-lib.txt
+```
+Make sure to package these files along with released transforms otherwise users won't be able to load them.
 
 ## Transforms repository
 
