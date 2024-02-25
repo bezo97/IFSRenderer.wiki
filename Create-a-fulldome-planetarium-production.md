@@ -11,11 +11,11 @@ IFSRenderer is capable of exporting so called "dome master" animations that can 
   - Set the framerate to between 20-60 FPS.
 
 ## Step 3 - Projection settings
-  - Set up a square aspect ratio for the image. This is important because the projection only looks correct on square. A good starting point is `4K` (3840x3840) or `8K` (7680x7680) square. To do this, select the `Final` rendering mode in the top-right corner and enter the resolution. (Protip: Edit `ResolutionPresets.json` to add your frequently used setups).
-  - In the camera settings (bottom-left panel), set the Projection to `Fisheye` and the Field-Of-View to `90`.
+  - In the camera settings (bottom-left panel), set the Projection to `Fisheye`. This will also set the field-of-view to 90 and the image aspect ratio to 1:1 which is required for this projection to work correctly.
   - Preview the animation and adjust the camera position/orientation: The center of the circle will get projected onto the top of the dome and the edges of the circle will get projected onto the side of the dome.
 
-## Step 4 Export
+## Step 4 - Export
+  - Switch to `Final` rendering mode in the top-right panel and set the resolution that fits your projector. A good starting point is `4K` (3840x3840) or `8K` (7680x7680) square.
   - Review the animation export settings as described in the [Animations tutorial](Animations).
   - Don't forget to set the rendering mode to `Final` and rewind the timeline to the beginning.
   - Hit `Export`/`Export animations frames` to select the output folder and let it cook.
