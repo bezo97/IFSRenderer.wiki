@@ -37,7 +37,7 @@ In this example `@Radius` is a custom variable that the user can modify in the e
  - You can do `return discarded_point;` to reset the iteration state.
  - `iter_depth` is an input of type `int`. It is the current iteration depth. Feel free to experiment with it.
 
-## Using shared code in transforms (unreleased feature)
+## Using shared code in transforms
 
 In case you want to share common functions, constants etc. among transforms, you can do so by placing files containing glsl snippets in the `Library/Includes/` directory. These will be inserted in the compute kernel to be used in transforms.  
 In the transforms where you want to use shared code, add the following line in the header: (any extension is accepted)
