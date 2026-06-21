@@ -42,6 +42,7 @@ Post-effect plugins are plain text files with the `.ifsfx` extension, containing
 // vec2 "uv" holds normalized coordinates.
 // vec4 "input_color" holds the color from input_tex at uv coordinates.
 // int "width" and "height" uniforms hold the image dimensions in pixels.
+// vec3 "getPaletteColor(index)" can be used to sample the palette loaded in the editor. Pass a float index between 0-1 as argument.
 // Modify vec4 'output_color' - its final value is the output pixel.
 
 int size = int(@Size);
@@ -58,7 +59,7 @@ output_color = mix(input_color, input_color+blur, @Strength);
 
 ### Parameters
 
-`@Name` (required), `@Version` (required), and `@Description` (optional) are reserved metadata fields.
+`@Name` (required), `@Version` (required), `@Description` (optional) and `@Use` (optional) are reserved metadata fields.
 
 Any other `@FieldName: defaultValue` line becomes a user-editable parameter:
 
@@ -66,3 +67,11 @@ Any other `@FieldName: defaultValue` line becomes a user-editable parameter:
 - **Vec3:** `@Offset: 0 0 0` — three space-separated numbers
 
 Inside the shader, reference parameters with `@FieldName`. They are replaced with their corresponding values at runtime.
+
+### Includes
+
+Functions cannot be defined in plugins. If you have a glsl library you want to use, add a glsl snippet in `/Library/Includes/` folder, then add the following line to your plugin:
+```
+@Use: MyFunctions.glsl
+```
+
